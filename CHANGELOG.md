@@ -1,3 +1,8 @@
+countdown 2.9 - 2026.12.23
+===========================================================
+* [fix] Years up to 2100, readable dynamic display on dark background (#3)
+* [refactor] Apply Rector suggestions
+
 countdown 2.8 - 2026.11.15
 ===========================================================
 * [fix] Widget: saved values selected, months names, dates limits, real calendar difference, same time zone for dynamic display
