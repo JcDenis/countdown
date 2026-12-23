@@ -2,6 +2,8 @@
 .is-countdown {
 	border: 1px solid #ccc;
 	background-color: #eee;
+	color: #333;
+	text-shadow: none;
 }
 .countdown-rtl {
 	direction: rtl;

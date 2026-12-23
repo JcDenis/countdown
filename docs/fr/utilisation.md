@@ -32,7 +32,7 @@ Le widget compare la date du jour à une date que vous choisissez.
 
 ![Réglages du widget CountDown](img/widget-reglages.png)
 
-Choisissez la date d'arrivée ou de départ dans les listes : _An_, _Mois_, _Jour_, _Heure_, _Minute_ et _Seconde_.
+Choisissez la date d'arrivée ou de départ dans les listes : _An_, _Mois_, _Jour_, _Heure_, _Minute_ et _Seconde_. Les années vont de 1902 à 2100.
 
 L'heure est celle du fuseau horaire de votre blog.
 

@@ -34,7 +34,7 @@ class Widgets
         $array_year  = $array_number_of_times = [];
         $array_month = $array_day = $array_hour = $array_minute = [];
         // Combo values are strings, as saved settings, to be selected
-        for ($i = 1902;$i <= 2037;$i++) {
+        for ($i = 1902;$i <= 2100;$i++) {
             $array_year[(string) $i] = (string) $i;
         }
         for ($i = 1;$i <= 12;$i++) {
