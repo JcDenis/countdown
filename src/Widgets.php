@@ -30,9 +30,12 @@ class Widgets
         }
 
         $tz = App::blog()->settings()->get('system')->getStr('blog_timezone', false);
-
-        $array_year  = $array_number_of_times = [];
-        $array_month = $array_day = $array_hour = $array_minute = [];
+        $array_year = [];
+        $array_number_of_times = [];
+        $array_month = [];
+        $array_day = [];
+        $array_hour = [];
+        $array_minute = [];
         // Combo values are strings, as saved settings, to be selected
         for ($i = 1902;$i <= 2100;$i++) {
             $array_year[(string) $i] = (string) $i;
@@ -196,7 +199,7 @@ class Widgets
         # output
         $text = ($after) ? $w->get('text_after') : $w->get('text_before');
         $text = is_string($text) ? $text : '';
-        if (strlen($text) > 0) {
+        if ($text !== '') {
             $text .= ' ';
         }
 
