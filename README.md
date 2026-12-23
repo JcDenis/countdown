@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/jcdenis/countdown?color=lightblue)](https://github.com/JcDenis/countdown/releases)
 ![Date](https://img.shields.io/github/release-date/jcdenis/countdown?color=red)
-[![Dotclear](https://img.shields.io/badge/dotclear-v2.36-137bbb.svg)](https://fr.dotclear.org/download)
+[![Dotclear](https://img.shields.io/badge/dotclear-v2.39-137bbb.svg)](https://fr.dotclear.org/download)
 [![Repository](https://img.shields.io/badge/repository-official-9ac123.svg)](https://dotclear.org/plugin/detail/countdown)
 [![License](https://img.shields.io/github/license/jcdenis/countdown?color=white)](https://github.com/JcDenis/countdown/blob/master/LICENSE)
 
@@ -17,7 +17,7 @@ A [user guide in French](https://github.com/JcDenis/countdown/blob/master/docs/f
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1
+* PHP 8.2
 * Dotclear permissions to manage widgets
 
 ## USAGE
